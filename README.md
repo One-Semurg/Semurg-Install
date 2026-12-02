@@ -3,7 +3,7 @@
 Semurg is a self-hosted memory for AI agents (a knowledge graph, vectors and graph RAG in one store) and a database for
 the data around them. The first node is free, needs no account and no licence key, and keeps your data on your machine.
 
-**Requirements:** Linux on an Intel or AMD x86-64 processor with AVX2 or newer, glibc 2.34 or newer, 2 CPU threads, 8 GB of
+**Requirements:** Linux on an Intel or AMD x86-64 processor with AVX2 or newer, glibc 2.34 or newer, 2 CPU threads, 4 GB of
 memory and 20 GB of free disk. The installer is tested with every release on Ubuntu 24.04 and also passes on Ubuntu 22.04,
 Debian 12 and 13, Rocky Linux 9, AlmaLinux 9 and Fedora 41.
 

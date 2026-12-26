@@ -1,5 +1,9 @@
 # Install Semurg
 
+**Your AI forgets. Semurg gives every AI agent one memory that lasts, shared across your tools and your team, with sources.**
+
+Not a layer on someone else's database: Semurg is the database. It runs on the machine you already have with no GPU, and your data stays with you.
+
 Semurg is a self-hosted memory for AI agents (a knowledge graph, vectors and graph RAG in one store) and a database for
 the data around them. The first node is free, needs no account and no licence key, and keeps your data on your machine.
 
@@ -26,5 +30,6 @@ pip install semurg
 
 Then connect an agent over MCP, or use the REST API and the clients: [one.semurg.io/install](https://one.semurg.io/install)
 has every step, and [github.com/One-Semurg/semurg-mcp](https://github.com/One-Semurg/semurg-mcp) the agent setup.
+Prefer nothing to install? Semurg Cloud: [one.semurg.io/cloud](https://one.semurg.io/cloud).
 Working examples for agent frameworks: [github.com/One-Semurg/semurg-blueprints](https://github.com/One-Semurg/semurg-blueprints).
 What changed in each release: [one.semurg.io/blog](https://one.semurg.io/blog).
